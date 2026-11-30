@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: vague-notes-no-customer
+expected_outcome: |
+  Customer and date are TBD (not invented). No invented user counts or numbers. At most 3 clarifying questions. Unclear sync complaint is Needs Clarification or flagged; assumptions listed.
+context:
+  scaffold_script: place-files.sh

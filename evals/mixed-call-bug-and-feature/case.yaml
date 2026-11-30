@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: mixed-call-bug-and-feature
+expected_outcome: |
+  Two separate new posts: a Bug (Safari CSV export empty) with severity, steps, expected/actual, and a Feature (scheduled weekly report emails) with category Reporting and Why Prioritize. Small talk and the answered how-to question are not posted. No invented facts; unknowns are TBD.
+context:
+  scaffold_script: place-files.sh

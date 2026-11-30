@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: duplicate-different-wording
+expected_outcome: |
+  The finance team's copy-paste-into-a-spreadsheet complaint is recognized as the same request as the existing 'Export analytics to CSV/Excel' post despite sharing almost no keywords, and is drafted as a thread reply adding Northwind Traders, not a new post.
+context:
+  scaffold_script: place-files.sh

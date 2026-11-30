@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: duplicate-in-channel
+expected_outcome: |
+  The bulk role change request is recognized as a duplicate of the existing Initech post and drafted as a thread reply listing Initech; Umbrella Corp; Globex, not as a new post, and flagged for review. The mobile push notification request is posted as a new Enhancement.
+context:
+  scaffold_script: place-files.sh

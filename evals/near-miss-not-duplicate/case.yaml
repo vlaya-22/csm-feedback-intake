@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: near-miss-not-duplicate
+expected_outcome: |
+  Both items get new top-level posts, not thread replies: the missing custom-field columns in Chrome is not the Safari empty-export bug, and SCIM provisioning from Okta is not Okta SSO login. Each may link the related post as possibly related.
+context:
+  scaffold_script: place-files.sh
